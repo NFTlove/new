@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Xcode user-specific state (window layout, breakpoints, etc.)
+xcuserdata/
+*.xcuserstate
+
+# Build products
+build/
+DerivedData/
+
+# Swift Package Manager
+.swiftpm/
+.build/
+
+# Secrets — API keys live here, never committed (used from Feature 5 onward)
+Secrets.xcconfig
